@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: docflow-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: docflow
+      MYSQL_USER: docflow
+      MYSQL_PASSWORD: docflow
+    ports:
+      - "3306:3306"
+    volumes:
+      - docflow_mysql_data:/var/lib/mysql
+
+volumes:
+  docflow_mysql_data:
