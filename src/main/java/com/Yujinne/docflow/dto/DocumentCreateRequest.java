@@ -8,7 +8,8 @@ import lombok.Setter;
 public class DocumentCreateRequest {
 
     private String originalFilename;
-    private String storedFilename;
+    // storedFilename 자동 생성하기 위해 요청에서 제외
+    // private String storedFilename;
     private String storedPath;
     private String contentType;
     private Long size;
